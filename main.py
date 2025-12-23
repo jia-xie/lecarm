@@ -18,6 +18,10 @@ def main():
     
     print("Connected to simulation")
     
+    # Enable gravity compensation
+    print("\nEnabling gravity compensation...")
+    robot.enable_gravity_compensation(enable=True)
+    
     # Move to home position
     print("\nMoving to home position...")
     robot.move_to_home()

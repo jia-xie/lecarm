@@ -116,6 +116,31 @@ class RobotArm:
         home_position = [0.0] * 6
         return self.set_joint_positions(home_position)
     
+    def enable_gravity_compensation(self, enable: bool = True) -> bool:
+        """
+        Enable or disable gravity compensation.
+        
+        Args:
+            enable: True to enable, False to disable
+        
+        Returns:
+            True if successful, False if not supported
+        """
+        if hasattr(self.controller, 'enable_gravity_compensation'):
+            return self.controller.enable_gravity_compensation(enable)
+        return False
+    
+    def get_gravity_compensation_torques(self) -> Optional[List[float]]:
+        """
+        Get gravity compensation torques for current configuration.
+        
+        Returns:
+            List of gravity compensation torques, or None if not supported
+        """
+        if hasattr(self.controller, 'get_gravity_compensation_torques'):
+            return self.controller.get_gravity_compensation_torques()
+        return None
+    
     def move_to_position(self, positions: List[float], duration: float = 2.0) -> bool:
         """
         Smoothly move to target positions over specified duration.

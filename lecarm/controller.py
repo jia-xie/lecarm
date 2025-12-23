@@ -87,4 +87,27 @@ class RobotController(ABC):
             True if connected, False otherwise
         """
         pass
+    
+    def get_gravity_compensation_torques(self) -> Optional[List[float]]:
+        """
+        Compute gravity compensation torques for current joint configuration.
+        
+        This is an optional method - not all controllers may support it.
+        
+        Returns:
+            List of gravity compensation torques, or None if not supported
+        """
+        return None
+    
+    def enable_gravity_compensation(self, enable: bool = True) -> bool:
+        """
+        Enable or disable gravity compensation.
+        
+        Args:
+            enable: True to enable, False to disable
+        
+        Returns:
+            True if successful, False if not supported
+        """
+        return False
 
