@@ -1,6 +1,5 @@
 <?xml version="1.0" ?>
 <!-- Generated using onshape-to-robot -->
-<!-- Onshape https://cad.onshape.com/documents/3af1ae8e604a989bd5ff379c/w/40c2021042e6c09aafc51376/e/7dba81e192b8b61b9d687d4a -->
 <robot name="lecarm">
   <!-- Link base_link -->
   <link name="base_link">
@@ -29,13 +28,13 @@
   <!-- Link link_1 -->
   <link name="link_1">
     <inertial>
-      <origin xyz="-0.00219475 -0.0179139 -0.0338242" rpy="0 0 0"/>
+      <origin xyz="-0.00219475 0.0179139 0.0338242" rpy="0 0 0"/>
       <mass value="0.444751"/>
-      <inertia ixx="0.000237284" ixy="-2.44725e-06" ixz="-3.69641e-06" iyy="0.000247172" iyz="-2.04564e-05" izz="0.000237006"/>
+      <inertia ixx="0.000237284" ixy="2.44725e-06" ixz="3.69641e-06" iyy="0.000247172" iyz="-2.04564e-05" izz="0.000237006"/>
     </inertial>
     <!-- Part link_1_parts -->
     <visual>
-      <origin xyz="-0.00219475 -0.0179139 -0.0338242" rpy="3.14159 7.87629e-17 1.13731e-16"/>
+      <origin xyz="-0.00219475 0.0179139 0.0338242" rpy="-6.30193e-30 -7.87629e-17 -1.13731e-16"/>
       <geometry>
         <mesh filename="package://assets/merged/link_1_visual.stl"/>
       </geometry>
@@ -44,7 +43,7 @@
       </material>
     </visual>
     <collision>
-      <origin xyz="-0.00219475 -0.0179139 -0.0338242" rpy="3.14159 7.87629e-17 1.13731e-16"/>
+      <origin xyz="-0.00219475 0.0179139 0.0338242" rpy="-6.30193e-30 -7.87629e-17 -1.13731e-16"/>
       <geometry>
         <mesh filename="package://assets/merged/link_1_collision.stl"/>
       </geometry>
@@ -53,13 +52,13 @@
   <!-- Link link_2 -->
   <link name="link_2">
     <inertial>
-      <origin xyz="0.19584 -9.32605e-05 0.025455" rpy="0 0 0"/>
+      <origin xyz="0.19584 9.32605e-05 -0.025455" rpy="0 0 0"/>
       <mass value="0.709516"/>
-      <inertia ixx="0.000407443" ixy="-1.86329e-05" ixz="3.1692e-05" iyy="0.00635039" iyz="-7.42427e-07" izz="0.00621043"/>
+      <inertia ixx="0.000407443" ixy="1.86329e-05" ixz="-3.1692e-05" iyy="0.00635039" iyz="-7.42427e-07" izz="0.00621043"/>
     </inertial>
     <!-- Part link_2_parts -->
     <visual>
-      <origin xyz="0.19584 -9.32605e-05 0.025455" rpy="1.5708 -1.5708 0"/>
+      <origin xyz="0.19584 9.32605e-05 -0.025455" rpy="-1.5708 1.5708 0"/>
       <geometry>
         <mesh filename="package://assets/merged/link_2_visual.stl"/>
       </geometry>
@@ -68,7 +67,7 @@
       </material>
     </visual>
     <collision>
-      <origin xyz="0.19584 -9.32605e-05 0.025455" rpy="1.5708 -1.5708 0"/>
+      <origin xyz="0.19584 9.32605e-05 -0.025455" rpy="-1.5708 1.5708 0"/>
       <geometry>
         <mesh filename="package://assets/merged/link_2_collision.stl"/>
       </geometry>
@@ -77,13 +76,13 @@
   <!-- Link link_3 -->
   <link name="link_3">
     <inertial>
-      <origin xyz="-0.179089 -0.054481 0.0272598" rpy="0 0 0"/>
+      <origin xyz="-0.179089 0.054481 -0.0272598" rpy="0 0 0"/>
       <mass value="0.588841"/>
-      <inertia ixx="0.000419067" ixy="-0.000560683" ixz="7.09747e-05" iyy="0.00511327" iyz="1.24132e-05" izz="0.00516363"/>
+      <inertia ixx="0.000419067" ixy="0.000560683" ixz="-7.09747e-05" iyy="0.00511327" iyz="1.24132e-05" izz="0.00516363"/>
     </inertial>
     <!-- Part link_3_parts -->
     <visual>
-      <origin xyz="-0.179089 -0.054481 0.0272598" rpy="1.5708 -1.5708 0"/>
+      <origin xyz="-0.179089 0.054481 -0.0272598" rpy="-1.5708 1.5708 0"/>
       <geometry>
         <mesh filename="package://assets/merged/link_3_visual.stl"/>
       </geometry>
@@ -92,7 +91,7 @@
       </material>
     </visual>
     <collision>
-      <origin xyz="-0.179089 -0.054481 0.0272598" rpy="1.5708 -1.5708 0"/>
+      <origin xyz="-0.179089 0.054481 -0.0272598" rpy="-1.5708 1.5708 0"/>
       <geometry>
         <mesh filename="package://assets/merged/link_3_collision.stl"/>
       </geometry>
@@ -101,13 +100,13 @@
   <!-- Link link_4 -->
   <link name="link_4">
     <inertial>
-      <origin xyz="-0.0508877 -0.0613607 0.0229646" rpy="0 0 0"/>
+      <origin xyz="-0.0508877 0.0613607 -0.0229646" rpy="0 0 0"/>
       <mass value="0.417218"/>
-      <inertia ixx="0.000472054" ixy="-0.000211282" ixz="7.46746e-06" iyy="0.000433549" iyz="8.31181e-06" izz="0.000574725"/>
+      <inertia ixx="0.000472054" ixy="0.000211282" ixz="-7.46746e-06" iyy="0.000433549" iyz="8.31181e-06" izz="0.000574725"/>
     </inertial>
     <!-- Part link_4_parts -->
     <visual>
-      <origin xyz="-0.0508877 -0.0613607 0.0229646" rpy="3.14159 1.5708 0"/>
+      <origin xyz="-0.0508877 0.0613607 -0.0229646" rpy="-6.19875e-16 -1.5708 0"/>
       <geometry>
         <mesh filename="package://assets/merged/link_4_visual.stl"/>
       </geometry>
@@ -116,7 +115,7 @@
       </material>
     </visual>
     <collision>
-      <origin xyz="-0.0508877 -0.0613607 0.0229646" rpy="3.14159 1.5708 0"/>
+      <origin xyz="-0.0508877 0.0613607 -0.0229646" rpy="-6.19875e-16 -1.5708 0"/>
       <geometry>
         <mesh filename="package://assets/merged/link_4_collision.stl"/>
       </geometry>
@@ -125,13 +124,13 @@
   <!-- Link link_5 -->
   <link name="link_5">
     <inertial>
-      <origin xyz="0.00152285 -1.29472e-06 -0.0411038" rpy="0 0 0"/>
+      <origin xyz="0.00152285 1.29472e-06 0.0411038" rpy="0 0 0"/>
       <mass value="0.36625"/>
-      <inertia ixx="0.000180916" ixy="6.62368e-09" ixz="-1.78748e-06" iyy="0.000163912" iyz="7.86476e-08" izz="0.000146194"/>
+      <inertia ixx="0.000180916" ixy="-6.62368e-09" ixz="1.78748e-06" iyy="0.000163912" iyz="7.86476e-08" izz="0.000146194"/>
     </inertial>
     <!-- Part link_5_parts -->
     <visual>
-      <origin xyz="0.00152285 -1.29472e-06 -0.0411038" rpy="4.66756e-15 -7.97277e-15 1.5708"/>
+      <origin xyz="0.00152285 1.29472e-06 0.0411038" rpy="-3.14159 7.97277e-15 -1.5708"/>
       <geometry>
         <mesh filename="package://assets/merged/link_5_visual.stl"/>
       </geometry>
@@ -140,7 +139,7 @@
       </material>
     </visual>
     <collision>
-      <origin xyz="0.00152285 -1.29472e-06 -0.0411038" rpy="4.66756e-15 -7.97277e-15 1.5708"/>
+      <origin xyz="0.00152285 1.29472e-06 0.0411038" rpy="-3.14159 7.97277e-15 -1.5708"/>
       <geometry>
         <mesh filename="package://assets/merged/link_5_collision.stl"/>
       </geometry>
@@ -172,7 +171,7 @@
   </link>
   <!-- Joint from link_5 to link_6 -->
   <joint name="6" type="revolute">
-    <origin xyz="-0.0225 4.42242e-15 -0.042" rpy="-1.5708 0.523599 1.5708"/>
+    <origin xyz="-0.0225 -4.42242e-15 0.042" rpy="1.5708 -0.523599 -1.5708"/>
     <parent link="link_5"/>
     <child link="link_6"/>
     <axis xyz="0 0 1"/>
@@ -180,7 +179,7 @@
   </joint>
   <!-- Joint from link_4 to link_5 -->
   <joint name="5" type="revolute">
-    <origin xyz="-0.042 -0.074 0.02325" rpy="-1.5708 -8.83936e-17 1.5708"/>
+    <origin xyz="-0.042 0.074 -0.02325" rpy="-1.5708 8.83936e-17 -1.5708"/>
     <parent link="link_4"/>
     <child link="link_5"/>
     <axis xyz="0 0 1"/>
@@ -188,7 +187,7 @@
   </joint>
   <!-- Joint from link_3 to link_4 -->
   <joint name="4" type="revolute">
-    <origin xyz="-0.245 -0.06 0.0504" rpy="-3.14159 -6.27038e-15 1.5708"/>
+    <origin xyz="-0.245 0.06 -0.0504" rpy="-3.14159 6.27038e-15 -1.5708"/>
     <parent link="link_3"/>
     <child link="link_4"/>
     <axis xyz="0 0 1"/>
@@ -196,7 +195,7 @@
   </joint>
   <!-- Joint from link_2 to link_3 -->
   <joint name="3" type="revolute">
-    <origin xyz="0.264 -5.68989e-16 -5.20417e-17" rpy="3.40336e-15 -2.0362e-14 6.69456e-15"/>
+    <origin xyz="0.264 5.68989e-16 5.20417e-17" rpy="3.40336e-15 2.0362e-14 -6.69456e-15"/>
     <parent link="link_2"/>
     <child link="link_3"/>
     <axis xyz="0 0 1"/>
@@ -204,7 +203,7 @@
   </joint>
   <!-- Joint from link_1 to link_2 -->
   <joint name="2" type="revolute">
-    <origin xyz="-0.027175 -0.02 -0.037" rpy="1.5708 -6.23365e-15 1.5708"/>
+    <origin xyz="-0.027175 0.02 0.037" rpy="1.5708 6.23365e-15 -1.5708"/>
     <parent link="link_1"/>
     <child link="link_2"/>
     <axis xyz="0 0 1"/>
@@ -212,17 +211,17 @@
   </joint>
   <!-- Joint from base_link to link_1 -->
   <joint name="1" type="revolute">
-    <origin xyz="-3.27408e-33 0 -7.39557e-34" rpy="-3.14159 7.87629e-17 1.13731e-16"/>
+    <origin xyz="-3.27408e-33 0 -7.39557e-34" rpy="6.31089e-30 7.87629e-17 1.13731e-16"/>
     <parent link="base_link"/>
     <child link="link_1"/>
     <axis xyz="0 0 1"/>
     <limit effort="10" velocity="10" lower="-3.141592653589793" upper="3.141592653589793"/>
   </joint>
-  <link name="world"/>
+  <!-- <link name="world"/>
 
   <joint name="fixed_base" type="fixed">
     <parent link="world"/>
     <child link="base_link"/>
     <origin xyz="0 0 0" rpy="0 0 0"/>
-  </joint>
+  </joint> -->
 </robot>
