@@ -1,0 +1,14 @@
+[project]
+name = "lecarm"
+version = "0.1.0"
+description = "LeCARM - 6-DOF Robot Arm Control and Simulation"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "pybullet",
+    "mujoco",
+    "damiao-motor",
+    "python-can<5.0,>=4.3",
+    "flask>=3.0",
+    "onshape-to-robot[pybullet]",
+]
